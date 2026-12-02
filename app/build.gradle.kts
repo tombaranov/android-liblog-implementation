@@ -6,6 +6,8 @@ plugins {
 android {
     namespace = "tombaranov.log.app"
 
+    ndkVersion = "30.0.16248370"
+
     defaultConfig {
         applicationId = "tombaranov.log.app"
         minSdk = 26
@@ -32,6 +34,11 @@ android {
     }
     buildFeatures {
         compose = true
+    }
+    externalNativeBuild {
+        cmake {
+            version = "4.1.2"
+        }
     }
 }
 
